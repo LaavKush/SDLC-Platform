@@ -42,7 +42,7 @@ Work is structured across three distinct ticket entities rather than a single ge
 ## System Architecture
 
 <div align="center">
-  <img src="./docs/SDLC%20Platform%20System%20Architecture.png" alt="SDLC Platform System Architecture" width="100%" />
+  <img src="./SDLC%20Platform%20System%20Architecture.png" alt="SDLC Platform System Architecture" width="100%" />
 </div>
 
 The platform is designed around a decoupled client-server model with a layered Spring Boot backend:
